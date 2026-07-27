@@ -1,0 +1,2 @@
+num_images,num_crack,num_noncrack,accuracy,precision_crack,recall_crack,f1_crack,true_crack_pred_crack,true_crack_pred_noncrack,true_noncrack_pred_crack,true_noncrack_pred_noncrack
+1000,500,500,0.81,0.785977859778598,0.852,0.817658349328215,426,74,116,384

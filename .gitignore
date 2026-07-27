@@ -1,0 +1,47 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+slprj/
+codegen/
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+.codex-remote-attachments/
+
+# Local datasets
+data/
+SDNET2018/
+
+# Dataset-derived samples and machine-specific manifests
+models/sdnet_patch_library.mat
+results/*manifest.csv
+results/*predictions.csv
+results/*candidate_files.csv
+results/*selected_files.csv
+
+# Generated presentation previews and intermediate graphics
+results/template_preview/
+results/defense_ppt_preview/
+results/ppt_latest_images/
+results/ppt_crops/
+results/ppt_*.png
+
+# Personal coursework documents and local writing drafts
+*.doc
+*.docx
+*.pptx
+project_conversation_memory_export.txt
+project_report_text_draft.txt
+project_terms_explained.txt
+
+# Local report-generation scripts with machine-specific paths
+scripts/create_defense_ppt.ps1
+scripts/create_defense_word_report.ps1
+scripts/update_word_to_ppt_mixed.ps1
+scripts/update_word_to_ppt_mixed_simple.ps1
+scripts/expand_word_algorithm_explanation.ps1
